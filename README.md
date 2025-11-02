@@ -1,8 +1,10 @@
 ## Installation
 
 1. Installing dependencies and setting up docker:
+Firstly rename ".env.example" to ".env"
 
 ```
+php artisan key:generate
 npm install
 composer install
 docker compose up -d
